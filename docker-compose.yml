@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  0-shell:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: 0-shell-container
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./:/workspace
+    working_dir: /workspace
